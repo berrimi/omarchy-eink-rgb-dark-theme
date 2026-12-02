@@ -21,4 +21,3 @@ a faint RGB filter mosaic, and a little ghosting.
 - Cycle wallpapers with `omarchy theme bg next`; the live loop shows up in the picker beside the stills.
 - Intros can be toggled with `omarchy theme bg intro toggle`. Appearance > Animations also stops them.
 - Only colour files and media are shipped, so the theme installs cleanly from a git repo too.
-# omarchy-eink-rgb-dark-theme
