@@ -10,3 +10,7 @@ a faint RGB filter mosaic, and a little ghosting.
 ```bash
 omarchy theme install https://github.com/berrimi/omarchy-eink-rgb-dark-theme
 ```
+
+---
+
+Licensed under the [MIT License](LICENSE).
